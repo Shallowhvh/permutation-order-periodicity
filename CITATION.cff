@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this research, please cite the versioned manuscript and repository."
+title: "Exact Modular Periodicity of the Sum of Permutation Orders"
+authors:
+  - name: "Shallowhvh"
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/Shallowhvh/permutation-order-periodicity"
+preferred-citation:
+  type: report
+  title: "Exact Modular Periodicity of the Sum of Permutation Orders"
+  authors:
+    - name: "Shallowhvh"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/Shallowhvh/permutation-order-periodicity/releases/tag/v1.0.0"
